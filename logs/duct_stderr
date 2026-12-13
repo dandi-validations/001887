@@ -1,0 +1,88 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:05:36,073 [    INFO] Validating 56 files
+2026-12-13 06:05:43,972 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:44,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:44,553 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:44,634 [    INFO] [1/56] sub-M11/sub-M11_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:05:44,729 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:44,887 [    INFO] [2/56] sub-M11/sub-M11_ses-TD1Shock.nwb: OK
+2026-12-13 06:05:45,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:45,151 [    INFO] [3/56] sub-M6/sub-M6_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:05:45,260 [    INFO] [4/56] sub-F6/sub-F6_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:05:45,300 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:45,463 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:05:45,532 [    INFO] [5/56] sub-M6/sub-M6_ses-TD2NoShock_image.nwb: 1 issue
+2026-12-13 06:05:45,775 [    INFO] [6/56] sub-F6/sub-F6_ses-TD2NoShock_image.nwb: 1 issue
+2026-12-13 06:05:45,955 [    INFO] [7/56] sub-F4/sub-F4_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:05:46,420 [    INFO] [8/56] sub-F5/sub-F5_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:05:46,429 [    INFO] [9/56] sub-F4/sub-F4_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:05:46,768 [    INFO] [10/56] sub-F5/sub-F5_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:05:46,814 [    INFO] [11/56] sub-F7/sub-F7_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:05:47,248 [    INFO] [12/56] sub-F7/sub-F7_ses-TD2NoShock_image.nwb: 1 issue
+2026-12-13 06:05:53,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:06:01,053 [    INFO] [13/56] sub-F1/sub-F1_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:06:02,841 [    INFO] [14/56] sub-F9/sub-F9_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:06:02,902 [    INFO] [15/56] sub-F9/sub-F9_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:06:02,991 [    INFO] [16/56] sub-F3/sub-F3_ses-TD2NoShock.nwb: OK
+2026-12-13 06:06:03,137 [    INFO] [17/56] sub-F3/sub-F3_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:06:03,234 [    INFO] [18/56] sub-F13/sub-F13_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:06:03,295 [    INFO] [19/56] sub-F13/sub-F13_ses-TD2NoShock_image.nwb: 1 issue
+2026-12-13 06:06:03,672 [    INFO] [20/56] sub-M8/sub-M8_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:06:04,459 [    INFO] [21/56] sub-M8/sub-M8_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:06:04,654 [    INFO] [22/56] sub-M7/sub-M7_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:06:04,838 [    INFO] [23/56] sub-M5/sub-M5_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:06:04,854 [    INFO] [24/56] sub-M7/sub-M7_ses-TD1Shock.nwb: OK
+2026-12-13 06:06:04,929 [    INFO] [25/56] sub-M5/sub-M5_ses-TD2Shock_image.nwb: 1 issue
+2026-12-13 06:06:20,006 [    INFO] [26/56] sub-F2/sub-F2_ses-TD1Shock_image.nwb: 1 issue
+2026-12-13 06:06:20,356 [    INFO] [27/56] sub-M11/sub-M11_ses-TD2Shock_image/a6939696-8f73-47c4-b57c-e532d001f5de_external_file_0.avi: OK
+2026-12-13 06:06:20,426 [    INFO] [28/56] sub-M6/sub-M6_ses-TD2NoShock_image/8dd44b19-3785-4942-be5e-1b650e3f576d_external_file_0.avi: OK
+2026-12-13 06:06:20,486 [    INFO] [29/56] sub-M6/sub-M6_ses-TD1NoShock_image/22a91eb8-b8c2-4b35-afd0-6ab2e805215e_external_file_0.avi: OK
+2026-12-13 06:06:20,558 [    INFO] [30/56] sub-F1/sub-F1_ses-TD1Shock_image/c086e6f2-a038-4d16-af47-7c382d87e42f_external_file_0.avi: OK
+2026-12-13 06:06:20,618 [    INFO] [31/56] sub-F6/sub-F6_ses-TD2NoShock_image/3db9c231-d9c4-44ec-b311-fd95376c3eef_external_file_0.avi: OK
+2026-12-13 06:06:21,382 [    INFO] [32/56] sub-F11/sub-F11_ses-TD2NoShock.nwb: OK
+2026-12-13 06:06:21,446 [    INFO] [33/56] sub-F6/sub-F6_ses-TD1NoShock_image/1b659a76-3924-47cd-b857-3d4987b36779_external_file_0.avi: OK
+2026-12-13 06:06:21,693 [    INFO] [34/56] sub-F11/sub-F11_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:06:21,742 [    INFO] [35/56] sub-M10/sub-M10_ses-TD2NoShock_image.nwb: 1 issue
+2026-12-13 06:06:21,753 [    INFO] [36/56] sub-F4/sub-F4_ses-TD2Shock_image/4def6c19-4a82-40b3-b5e2-70467bf5177b_external_file_0.avi: OK
+2026-12-13 06:06:21,814 [    INFO] [37/56] sub-F4/sub-F4_ses-TD1Shock_image/6b87d022-0fa2-4e69-9a4d-abf86672c771_external_file_0.avi: OK
+2026-12-13 06:06:21,906 [    INFO] [38/56] sub-M10/sub-M10_ses-TD1NoShock_image.nwb: 1 issue
+2026-12-13 06:06:21,963 [    INFO] [39/56] sub-F5/sub-F5_ses-TD2Shock_image/e90f7093-1213-4564-acae-bf2f279b27ad_external_file_0.avi: OK
+2026-12-13 06:06:22,022 [    INFO] [40/56] sub-F5/sub-F5_ses-TD1Shock_image/60e1c585-bb60-44e2-a86a-50cb01b62010_external_file_0.avi: OK
+2026-12-13 06:06:22,080 [    INFO] [41/56] sub-F7/sub-F7_ses-TD1NoShock_image/79d8b408-8425-449d-a788-3537cf903705_external_file_0.avi: OK
+2026-12-13 06:06:22,139 [    INFO] [42/56] sub-F7/sub-F7_ses-TD2NoShock_image/16a11ba1-203f-428b-8e42-ae600d60838e_external_file_0.avi: OK
+2026-12-13 06:06:22,199 [    INFO] [43/56] sub-F9/sub-F9_ses-TD2Shock_image/7c801867-993e-4ade-aa84-7e34610cf90e_external_file_0.avi: OK
+2026-12-13 06:06:22,260 [    INFO] [44/56] sub-F9/sub-F9_ses-TD1Shock_image/a38efc1f-f902-476b-9079-a7931678ccab_external_file_0.avi: OK
+2026-12-13 06:06:22,321 [    INFO] [45/56] sub-F3/sub-F3_ses-TD1NoShock_image/acccb36b-e7b4-4adf-92f5-2943f05f3aea_external_file_0.avi: OK
+2026-12-13 06:06:22,383 [    INFO] [46/56] sub-F2/sub-F2_ses-TD1Shock_image/db51eb4c-2fb4-4024-ad63-92213f6319f4_external_file_0.avi: OK
+2026-12-13 06:06:22,445 [    INFO] [47/56] sub-F13/sub-F13_ses-TD2NoShock_image/dea3c4df-a0ef-480a-9bf2-e1e92bd35994_external_file_0.avi: OK
+2026-12-13 06:06:22,505 [    INFO] [48/56] sub-F13/sub-F13_ses-TD1NoShock_image/d5f5188d-6dff-4160-8127-6e1728d1cda3_external_file_0.avi: OK
+2026-12-13 06:06:22,566 [    INFO] [49/56] sub-M8/sub-M8_ses-TD2Shock_image/558fafc8-7433-45e1-8858-29a135efdde1_external_file_0.avi: OK
+2026-12-13 06:06:22,624 [    INFO] [50/56] sub-M8/sub-M8_ses-TD1Shock_image/4ba6a679-d0e5-4dec-9a14-b5b7e6495a72_external_file_0.avi: OK
+2026-12-13 06:06:22,682 [    INFO] [51/56] sub-M7/sub-M7_ses-TD2Shock_image/fe36294d-38b5-43fa-a42f-61b3e1e42f75_external_file_0.avi: OK
+2026-12-13 06:06:22,741 [    INFO] [52/56] sub-M5/sub-M5_ses-TD2Shock_image/20a73d22-82a0-4189-8448-ba60c5774ffc_external_file_0.avi: OK
+2026-12-13 06:06:22,800 [    INFO] [53/56] sub-M5/sub-M5_ses-TD1Shock_image/723cbbe7-df21-4b29-8b84-7520fb1be5aa_external_file_0.avi: OK
+2026-12-13 06:06:22,861 [    INFO] [54/56] sub-F11/sub-F11_ses-TD1NoShock_image/ee977792-5dab-45d2-a374-439b3ab9a621_external_file_0.avi: OK
+2026-12-13 06:06:22,923 [    INFO] [55/56] sub-M10/sub-M10_ses-TD2NoShock_image/f9a9b663-e755-4eec-88a5-cf5d7275b706_external_file_0.avi: OK
+2026-12-13 06:06:22,981 [    INFO] [56/56] sub-M10/sub-M10_ses-TD1NoShock_image/e2ab687c-cbd5-4a66-b345-197a3e4f2eb5_external_file_0.avi: OK
+2026-12-13 06:06:24,279 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 82
+By severity:
+  ERROR: 26
+  INFO: 56
+By validator:
+  dandi: 56
+  nwbinspector: 26
+By standard:
+  DANDI-LAYOUT: 56
+  N/A: 26
+2026-12-13 06:06:24,280 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.05.34Z-3854.log
+2026-12-13 06:06:25,032 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.06.25Z-13285.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
